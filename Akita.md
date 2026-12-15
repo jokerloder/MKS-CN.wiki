@@ -12,7 +12,7 @@ Akita 系列是小型越野运输车。
 
 ![Akita 车板](thumbs/Akita_Bed.png)
 
-<table width="100%">
+<table>
 <thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
 <tr><td>成本</td><td>200</td></tr>
@@ -39,7 +39,7 @@ Akita 可展开平板车板，提供货物安装节点和轮轴节点。
 
 ![Akita 核心舱](thumbs/Akita_Cab.png)
 
-<table width="100%">
+<table>
 <thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
 <tr><td>成本</td><td>200</td></tr>
@@ -70,7 +70,7 @@ Akita 漫游车的核心连接件，汇总车轮、货架和座椅。
 
 ![Akita 控制座椅](thumbs/Akita_Seat.png)
 
-<table width="100%">
+<table>
 <thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
 <tr><td>成本</td><td>200</td></tr>
@@ -99,7 +99,7 @@ Akita 外部控制座椅，可坐 1 名乘员。
 
 ![Akita 车轮](thumbs/Akita_Wheel.png)
 
-<table width="100%">
+<table>
 <thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
 <tr><td>成本</td><td>200</td></tr>

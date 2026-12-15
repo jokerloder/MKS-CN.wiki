@@ -12,13 +12,13 @@
 
 ![CT-25 低温冷却剂储罐](thumbs/USILS_CoolantTank.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">3800</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">甘油(250)</td></tr>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>甘油(250)</td></tr>
 </tbody>
 </table>
 
@@ -39,14 +39,14 @@
 
 ![Kerbcicle-250 低温休眠舱](thumbs/USILS_CryoTank250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">50000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5.0t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">2</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">甘油(500)</td></tr>
+<tr><td>成本</td><td>50000</td></tr>
+<tr><td>质量</td><td>5.0t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>甘油(500)</td></tr>
 </tbody>
 </table>
 
@@ -69,13 +69,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **低温冷冻器** — 把乘员冷冻休眠以长期保存生命，但解冻可能失败。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">低温舱已激活？</td><td width="8%">读数</td><td width="65%">只读状态：显示低温舱是否处于激活（冷冻）状态；激活后舱内乘员已休眠，不再计入船上可用乘员。</td></tr>
-<tr><td width="27%">低温舱计时：</td><td width="8%">读数</td><td width="65%">只读：激活时显示乘员已被冷冻的时长（游戏时间）；未激活时显示 Not Active。</td></tr>
-<tr><td width="27%">低温舱稳定性：</td><td width="8%">读数</td><td width="65%">只读：当前解冻成功的概率，以百分比显示。冷冻越久越低：默认超过 2 个 Kerbin 年才开始下降，10 年时降到 50% 后不再下降。</td></tr>
-<tr><td width="27%">进入低温冷冻</td><td width="8%">按钮</td><td width="65%">点击开始冷冻：消耗本舱的低温资源，把舱内乘员转入休眠并开始计时；需舱内有人、船上别处有科学家。激活后按钮变“解冻坎巴拉人”，再点解冻，超期可能失败。</td></tr>
+<tr><td>低温舱已激活？</td><td>读数</td><td>只读状态：显示低温舱是否处于激活（冷冻）状态；激活后舱内乘员已休眠，不再计入船上可用乘员。</td></tr>
+<tr><td>低温舱计时：</td><td>读数</td><td>只读：激活时显示乘员已被冷冻的时长（游戏时间）；未激活时显示 Not Active。</td></tr>
+<tr><td>低温舱稳定性：</td><td>读数</td><td>只读：当前解冻成功的概率，以百分比显示。冷冻越久越低：默认超过 2 个 Kerbin 年才开始下降，10 年时降到 50% 后不再下降。</td></tr>
+<tr><td>进入低温冷冻</td><td>按钮</td><td>点击开始冷冻：消耗本舱的低温资源，把舱内乘员转入休眠并开始计时；需舱内有人、船上别处有科学家。激活后按钮变“解冻坎巴拉人”，再点解冻，超期可能失败。</td></tr>
 </tbody>
 </table>
 
@@ -85,13 +85,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![肥料储罐（1.25）](thumbs/Fert_Tank_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">肥料(500)</td></tr>
+<tr><td>成本</td><td>1500</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>肥料(500)</td></tr>
 </tbody>
 </table>
 
@@ -114,11 +114,11 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -128,13 +128,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![肥料储罐（2.5）](thumbs/Fert_Tank_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">10000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.9t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">肥料(4500)</td></tr>
+<tr><td>成本</td><td>10000</td></tr>
+<tr><td>质量</td><td>0.9t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>肥料(4500)</td></tr>
 </tbody>
 </table>
 
@@ -157,11 +157,11 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -171,13 +171,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![肥料储罐（3.75）](thumbs/Fert_Tank_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">31500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.0t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">肥料(15000)</td></tr>
+<tr><td>成本</td><td>31500</td></tr>
+<tr><td>质量</td><td>3.0t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>肥料(15000)</td></tr>
 </tbody>
 </table>
 
@@ -200,11 +200,11 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -214,13 +214,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![自动料理机 25000](thumbs/USILS_Greenhouse_Cupola.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">5000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.708t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(100), 肥料(100), 护根(100), 电量(200)</td></tr>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>0.708t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(100), 肥料(100), 护根(100), 电量(200)</td></tr>
 </tbody>
 </table>
 
@@ -245,13 +245,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -261,14 +261,14 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![自动料理机 25000-I](thumbs/USILS_Greenhouse_Inline.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">5000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.52t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">2</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(300), 肥料(300), 护根(300), 电量(600)</td></tr>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>1.52t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(300), 肥料(300), 护根(300), 电量(600)</td></tr>
 </tbody>
 </table>
 
@@ -293,13 +293,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -309,13 +309,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![自动料理机 5000](thumbs/USILS_Greenhouse_MiniCupola.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">700</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.154t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(50), 肥料(50), 护根(50), 电量(100)</td></tr>
+<tr><td>成本</td><td>700</td></tr>
+<tr><td>质量</td><td>0.154t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(50), 肥料(50), 护根(50), 电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -340,13 +340,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -356,13 +356,13 @@ Kerbcicle-250 低温休眠舱，可冷冻 2 名乘员，冷冻与解冻都要科
 
 ![RT-5000 回收模块](thumbs/USILS_LgRecycler.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">5000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.75t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">3</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>3.75t</td></tr>
+<tr><td>乘员容量</td><td>3</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
 </tbody>
 </table>
 
@@ -387,13 +387,13 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -403,13 +403,13 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 ![生命维持迷你包（补给）](thumbs/LifeSupportMiniPack.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">350</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.02t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(100)</td></tr>
+<tr><td>成本</td><td>350</td></tr>
+<tr><td>质量</td><td>0.02t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(100)</td></tr>
 </tbody>
 </table>
 
@@ -432,11 +432,11 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -446,13 +446,13 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 ![生命维持迷你包（肥料）](thumbs/FertilizerMiniPack.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">300</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.02t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">肥料(100)</td></tr>
+<tr><td>成本</td><td>300</td></tr>
+<tr><td>质量</td><td>0.02t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>肥料(100)</td></tr>
 </tbody>
 </table>
 
@@ -475,11 +475,11 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -489,13 +489,13 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 ![生命维持迷你包（护根）](thumbs/MulchMiniPack.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">100</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.02t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">护根(100)</td></tr>
+<tr><td>成本</td><td>100</td></tr>
+<tr><td>质量</td><td>0.02t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>护根(100)</td></tr>
 </tbody>
 </table>
 
@@ -518,11 +518,11 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -532,13 +532,13 @@ RT-5000 大型回收器，能回收约八成补给消耗，最多服务 3 名乘
 
 ![RT-500 回收模块](thumbs/USILS_Recycler.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">100</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
+<tr><td>成本</td><td>100</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
 </tbody>
 </table>
 
@@ -563,13 +563,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -579,13 +579,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 ![观景舱](thumbs/USILS_SmCupola.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">100</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.35t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
+<tr><td>成本</td><td>100</td></tr>
+<tr><td>质量</td><td>0.35t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
 </tbody>
 </table>
 
@@ -610,13 +610,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -626,13 +626,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 ![生命维持储罐（1.25）](thumbs/LS_Tank_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(500), 护根(10)</td></tr>
+<tr><td>成本</td><td>1750</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(500), 护根(10)</td></tr>
 </tbody>
 </table>
 
@@ -655,11 +655,11 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -669,13 +669,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 ![生命维持储罐（2.5）](thumbs/LS_Tank_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">12250</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.9t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(4500), 护根(150)</td></tr>
+<tr><td>成本</td><td>12250</td></tr>
+<tr><td>质量</td><td>0.9t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(4500), 护根(150)</td></tr>
 </tbody>
 </table>
 
@@ -698,11 +698,11 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -712,13 +712,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 ![生命维持储罐（3.75）](thumbs/LS_Tank_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">39000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.0t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(15000), 护根(300)</td></tr>
+<tr><td>成本</td><td>39000</td></tr>
+<tr><td>质量</td><td>3.0t</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
+<tr><td>可存储</td><td>补给(15000), 护根(300)</td></tr>
 </tbody>
 </table>
 
@@ -741,11 +741,11 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
@@ -755,13 +755,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 ![观景舱](thumbs/USILS_ViewingCupola.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">100</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.35t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生命维持部门</td></tr>
+<tr><td>成本</td><td>100</td></tr>
+<tr><td>质量</td><td>0.35t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-生命维持部门</td></tr>
 </tbody>
 </table>
 
@@ -786,13 +786,13 @@ RT-500 小型回收器，回收约六成补给消耗，仅供 1 名乘员。
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 

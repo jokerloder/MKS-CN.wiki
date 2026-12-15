@@ -12,13 +12,13 @@
 
 ![KS-250-O建造者-轨道造船厂](thumbs/Konstruction_Orbital_Shipyard_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">8t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>8t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -41,28 +41,28 @@
 
 **建造机** — 用船上的材料现场加工货物部件，并存进本部件的库存槽。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">建造机</td><td width="8%">按钮</td><td width="65%">打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
+<tr><td>建造机</td><td>按钮</td><td>打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
 </tbody>
 </table>
 
 **拆解器** — 把本部件库存中的货物部件按比例拆回可用资源。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">拆解回收</td><td width="8%">按钮</td><td width="65%">打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
+<tr><td>拆解回收</td><td>按钮</td><td>打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
 </tbody>
 </table>
 
 **建造工头** — 召集附近乘员与建造助手，提高 EVA 建造可承载的质量上限。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">启用建造系统</td><td width="8%">按钮</td><td width="65%">需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
+<tr><td>启用建造系统</td><td>按钮</td><td>需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
 </tbody>
 </table>
 
@@ -72,13 +72,13 @@
 
 ![KS-500-O建造者-轨道造船厂](thumbs/Konstruction_Orbital_Shipyard_500.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">53t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>53t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -102,28 +102,28 @@
 
 **建造机** — 用船上的材料现场加工货物部件，并存进本部件的库存槽。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">建造机</td><td width="8%">按钮</td><td width="65%">打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
+<tr><td>建造机</td><td>按钮</td><td>打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
 </tbody>
 </table>
 
 **拆解器** — 把本部件库存中的货物部件按比例拆回可用资源。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">拆解回收</td><td width="8%">按钮</td><td width="65%">打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
+<tr><td>拆解回收</td><td>按钮</td><td>打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
 </tbody>
 </table>
 
 **建造工头** — 召集附近乘员与建造助手，提高 EVA 建造可承载的质量上限。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">启用建造系统</td><td width="8%">按钮</td><td width="65%">需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
+<tr><td>启用建造系统</td><td>按钮</td><td>需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
 </tbody>
 </table>
 
@@ -133,14 +133,14 @@
 
 ![KF-250 船厂制造机](thumbs/Kosntruction_Workshop_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">5000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">2.75t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(600), 材料套装(200), 专业零件(200)</td></tr>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>2.75t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(600), 材料套装(200), 专业零件(200)</td></tr>
 </tbody>
 </table>
 
@@ -165,28 +165,28 @@
 
 **建造机** — 用船上的材料现场加工货物部件，并存进本部件的库存槽。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">建造机</td><td width="8%">按钮</td><td width="65%">打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
+<tr><td>建造机</td><td>按钮</td><td>打开控制面板选择部件打印：需船上有工程师、材料充足、部件的质量与体积都在设备产能内，且本部件库存有能放下的空位；扣料后把成品存入空槽。</td></tr>
 </tbody>
 </table>
 
 **拆解器** — 把本部件库存中的货物部件按比例拆回可用资源。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">拆解回收</td><td width="8%">按钮</td><td width="65%">打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
+<tr><td>拆解回收</td><td>按钮</td><td>打开面板列出本部件库存中的货物；本部件资源空间足够时，点击“拆解部件”会清空这些库存，并按约 25%（向下取整）的材料成本返还资源。</td></tr>
 </tbody>
 </table>
 
 **建造工头** — 召集附近乘员与建造助手，提高 EVA 建造可承载的质量上限。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">启用建造系统</td><td width="8%">按钮</td><td width="65%">需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
+<tr><td>启用建造系统</td><td>按钮</td><td>需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
 </tbody>
 </table>
 
@@ -196,12 +196,12 @@
 
 ![PAL 机械爪](thumbs/PAL_Claw.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -225,10 +225,10 @@
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
@@ -240,13 +240,13 @@
 
 ![PAL 配重](thumbs/PAL_Counterweight.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.75t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100), 石头(1000)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.75t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100), 石头(1000)</td></tr>
 </tbody>
 </table>
 
@@ -269,11 +269,11 @@
 
 **配重** — 给配重部件瞬间装满或排空第一项压载资源，快速改变重量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">装载压舱物</td><td width="8%">按钮</td><td width="65%">把本部件的第一项资源瞬间填充到上限以增加配重，不额外消耗其他资源；仅空载时可点，装载后按钮换成“卸载压舱物”。</td></tr>
-<tr><td width="27%">卸载压舱物</td><td width="8%">按钮</td><td width="65%">把本部件的第一项压载资源瞬间排空到 0 以减轻重量；仅装载状态下可点，卸载后按钮换成“装载压舱物”。</td></tr>
+<tr><td>装载压舱物</td><td>按钮</td><td>把本部件的第一项资源瞬间填充到上限以增加配重，不额外消耗其他资源；仅空载时可点，装载后按钮换成“卸载压舱物”。</td></tr>
+<tr><td>卸载压舱物</td><td>按钮</td><td>把本部件的第一项压载资源瞬间排空到 0 以减轻重量；仅装载状态下可点，卸载后按钮换成“装载压舱物”。</td></tr>
 </tbody>
 </table>
 
@@ -283,13 +283,13 @@
 
 ![托架（2.5m）](thumbs/PAL_Cradle250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.5t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -312,10 +312,10 @@
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -327,13 +327,13 @@
 
 ![托架（3.75m）](thumbs/PAL_Cradle375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>1.5t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -356,10 +356,10 @@
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -371,12 +371,12 @@
 
 ![PAL 起重机](thumbs/PAL_Crane.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -399,14 +399,14 @@
 
 **磁力节点** — 耗电的可调磁铁，把前方部件吸向自己，便于抓取和搬运。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">磁力强度</td><td width="8%">读数</td><td width="65%">滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
-<tr><td width="27%">启用磁铁</td><td width="8%">按钮</td><td width="65%">开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
-<tr><td width="27%">停用磁铁</td><td width="8%">按钮</td><td width="65%">关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
-<tr><td width="27%">启用瞄准</td><td width="8%">按钮</td><td width="65%">开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
-<tr><td width="27%">停用瞄准</td><td width="8%">按钮</td><td width="65%">关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
+<tr><td>磁力强度</td><td>读数</td><td>滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
+<tr><td>启用磁铁</td><td>按钮</td><td>开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
+<tr><td>停用磁铁</td><td>按钮</td><td>关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
+<tr><td>启用瞄准</td><td>按钮</td><td>开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
+<tr><td>停用瞄准</td><td>按钮</td><td>关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
 </tbody>
 </table>
 
@@ -418,12 +418,12 @@
 
 ![PAL 叉车](thumbs/PAL_Forklift.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -446,10 +446,10 @@
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
@@ -461,12 +461,12 @@
 
 ![PAL 磁力机械臂](thumbs/PAL_Gripper.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -490,23 +490,23 @@
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
 **磁力节点** — 耗电的可调磁铁，把前方部件吸向自己，便于抓取和搬运。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">磁力强度</td><td width="8%">读数</td><td width="65%">滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
-<tr><td width="27%">启用磁铁</td><td width="8%">按钮</td><td width="65%">开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
-<tr><td width="27%">停用磁铁</td><td width="8%">按钮</td><td width="65%">关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
-<tr><td width="27%">启用瞄准</td><td width="8%">按钮</td><td width="65%">开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
-<tr><td width="27%">停用瞄准</td><td width="8%">按钮</td><td width="65%">关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
+<tr><td>磁力强度</td><td>读数</td><td>滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
+<tr><td>启用磁铁</td><td>按钮</td><td>开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
+<tr><td>停用磁铁</td><td>按钮</td><td>关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
+<tr><td>启用瞄准</td><td>按钮</td><td>开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
+<tr><td>停用瞄准</td><td>按钮</td><td>关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
 </tbody>
 </table>
 
@@ -518,13 +518,13 @@
 
 ![PAL 驼峰桁架](thumbs/PAL_Humpback.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.5t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -547,12 +547,12 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 ![PAL 梯子](thumbs/PAL_Ladder.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.05t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>0.05t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -575,12 +575,12 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 ![PAL 磁力垫](thumbs/PAL_MagPad.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -601,13 +601,13 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 ![PAL 磁力耦合器](thumbs/PAL_Magnet.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.0t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>1.0t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -630,14 +630,14 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 **磁力节点** — 耗电的可调磁铁，把前方部件吸向自己，便于抓取和搬运。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">磁力强度</td><td width="8%">读数</td><td width="65%">滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
-<tr><td width="27%">启用磁铁</td><td width="8%">按钮</td><td width="65%">开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
-<tr><td width="27%">停用磁铁</td><td width="8%">按钮</td><td width="65%">关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
-<tr><td width="27%">启用瞄准</td><td width="8%">按钮</td><td width="65%">开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
-<tr><td width="27%">停用瞄准</td><td width="8%">按钮</td><td width="65%">关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
+<tr><td>磁力强度</td><td>读数</td><td>滑块 0–100%，步长 1%，默认 0；越大吸附力越强、耗电也越多。仅飞行中可调，且要先开启磁铁才会施力。</td></tr>
+<tr><td>启用磁铁</td><td>按钮</td><td>开启磁铁并开始按强度耗电，在前方吸附范围内把部件拉向磁极；电量不足会自动关闭。启用状态下此按钮隐藏。</td></tr>
+<tr><td>停用磁铁</td><td>按钮</td><td>关闭磁铁，立即停止吸附与耗电；再次使用需点“启用磁铁”。只在磁铁开启时显示。</td></tr>
+<tr><td>启用瞄准</td><td>按钮</td><td>开启目标筛选：只吸引指定型号的对接部件（默认磁力垫），其他部件不吸；与磁铁总开关相互独立。</td></tr>
+<tr><td>停用瞄准</td><td>按钮</td><td>关闭目标筛选，对前方能被吸住的部件都施加磁力；仍受磁铁开关、强度与电力限制。</td></tr>
 </tbody>
 </table>
 
@@ -649,13 +649,13 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 ![PAL 小型车轮](thumbs/PAL_MiniWheel.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>0.5t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -678,13 +678,13 @@ PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的�
 
 ![PAL 多安装点桁架段](thumbs/PAL_MultiMount.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.3t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -707,12 +707,12 @@ PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建�
 
 ![PAL 稳定器](thumbs/PAL_Stabilizer.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -735,10 +735,10 @@ PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建�
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
@@ -750,13 +750,13 @@ PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建�
 
 ![PAL 桁架](thumbs/PAL_Truss.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.6t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(100)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.6t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量(100)</td></tr>
 </tbody>
 </table>
 
@@ -777,13 +777,13 @@ PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建�
 
 ![PAL 车轮](thumbs/PAL_Wheel.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -806,13 +806,13 @@ PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建�
 
 ![PAL 可调车轮（横向）](thumbs/PAL_Wheel_2.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -835,10 +835,10 @@ PAL 可调节车轮，在车轮上加伺服关节，能调整轮子的横向姿�
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
@@ -850,13 +850,13 @@ PAL 可调节车轮，在车轮上加伺服关节，能调整轮子的横向姿�
 
 ![PAL 可调车轮（纵向）](thumbs/PAL_Wheel_3.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -879,10 +879,10 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 **伺服配置** — 一键把本部件的一组舵机切到预设姿态（如折叠、抓取）。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">设置配置</td><td width="8%">按钮</td><td width="65%">按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
+<tr><td>设置配置</td><td>按钮</td><td>按钮名来自姿态预设。点击后先把本部件所有舵机目标复位到 0°，再让预设里的舵机按各自指定速度转到设定角度；飞行和编辑器可用，无需材料。</td></tr>
 </tbody>
 </table>
 
@@ -894,12 +894,12 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 ![Clamp-O-Tron 建造对接口 Jr.](thumbs/ConstructionPort0.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">800</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.02t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>800</td></tr>
+<tr><td>质量</td><td>0.02t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -922,19 +922,19 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 **可焊接端口** — 可调吸附的对接端口，能把已对接的两端焊成永久硬连接。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">压缩部件</td><td width="8%">按钮</td><td width="65%">把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
-<tr><td width="27%">压缩部件（旋转）</td><td width="8%">按钮</td><td width="65%">与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
-<tr><td width="27%">重置获取</td><td width="8%">按钮</td><td width="65%">清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
-<tr><td width="27%">多重焊接</td><td width="8%">按钮</td><td width="65%">自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
-<tr><td width="27%">端口力度</td><td width="8%">读数</td><td width="65%">对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口扭矩</td><td width="8%">读数</td><td width="65%">对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口滚转</td><td width="8%">读数</td><td width="65%">对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口范围</td><td width="8%">读数</td><td width="65%">对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
-<tr><td width="27%">角度</td><td width="8%">读数</td><td width="65%">吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
-<tr><td width="27%">吸附</td><td width="8%">读数</td><td width="65%">开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
+<tr><td>压缩部件</td><td>按钮</td><td>把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
+<tr><td>压缩部件（旋转）</td><td>按钮</td><td>与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
+<tr><td>重置获取</td><td>按钮</td><td>清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
+<tr><td>多重焊接</td><td>按钮</td><td>自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
+<tr><td>端口力度</td><td>读数</td><td>对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
+<tr><td>端口扭矩</td><td>读数</td><td>对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
+<tr><td>端口滚转</td><td>读数</td><td>对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
+<tr><td>端口范围</td><td>读数</td><td>对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
+<tr><td>角度</td><td>读数</td><td>吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
+<tr><td>吸附</td><td>读数</td><td>开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
 </tbody>
 </table>
 
@@ -944,12 +944,12 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 ![Clamp-O-Tron 建造对接口](thumbs/ConstructionPort1.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">280</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.05t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>280</td></tr>
+<tr><td>质量</td><td>0.05t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -972,19 +972,19 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 **可焊接端口** — 可调吸附的对接端口，能把已对接的两端焊成永久硬连接。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">压缩部件</td><td width="8%">按钮</td><td width="65%">把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
-<tr><td width="27%">压缩部件（旋转）</td><td width="8%">按钮</td><td width="65%">与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
-<tr><td width="27%">重置获取</td><td width="8%">按钮</td><td width="65%">清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
-<tr><td width="27%">多重焊接</td><td width="8%">按钮</td><td width="65%">自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
-<tr><td width="27%">端口力度</td><td width="8%">读数</td><td width="65%">对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口扭矩</td><td width="8%">读数</td><td width="65%">对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口滚转</td><td width="8%">读数</td><td width="65%">对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口范围</td><td width="8%">读数</td><td width="65%">对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
-<tr><td width="27%">角度</td><td width="8%">读数</td><td width="65%">吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
-<tr><td width="27%">吸附</td><td width="8%">读数</td><td width="65%">开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
+<tr><td>压缩部件</td><td>按钮</td><td>把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
+<tr><td>压缩部件（旋转）</td><td>按钮</td><td>与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
+<tr><td>重置获取</td><td>按钮</td><td>清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
+<tr><td>多重焊接</td><td>按钮</td><td>自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
+<tr><td>端口力度</td><td>读数</td><td>对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
+<tr><td>端口扭矩</td><td>读数</td><td>对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
+<tr><td>端口滚转</td><td>读数</td><td>对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
+<tr><td>端口范围</td><td>读数</td><td>对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
+<tr><td>角度</td><td>读数</td><td>吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
+<tr><td>吸附</td><td>读数</td><td>开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
 </tbody>
 </table>
 
@@ -994,12 +994,12 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 ![Clamp-O-Tron 建造对接口 Sr.](thumbs/ConstructionPort2.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">980</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.2t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-建造部门</td></tr>
+<tr><td>成本</td><td>980</td></tr>
+<tr><td>质量</td><td>0.2t</td></tr>
+<tr><td>制造商</td><td>USI-建造部门</td></tr>
 </tbody>
 </table>
 
@@ -1022,19 +1022,19 @@ PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿�
 
 **可焊接端口** — 可调吸附的对接端口，能把已对接的两端焊成永久硬连接。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">压缩部件</td><td width="8%">按钮</td><td width="65%">把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
-<tr><td width="27%">压缩部件（旋转）</td><td width="8%">按钮</td><td width="65%">与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
-<tr><td width="27%">重置获取</td><td width="8%">按钮</td><td width="65%">清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
-<tr><td width="27%">多重焊接</td><td width="8%">按钮</td><td width="65%">自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
-<tr><td width="27%">端口力度</td><td width="8%">读数</td><td width="65%">对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口扭矩</td><td width="8%">读数</td><td width="65%">对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口滚转</td><td width="8%">读数</td><td width="65%">对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
-<tr><td width="27%">端口范围</td><td width="8%">读数</td><td width="65%">对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
-<tr><td width="27%">角度</td><td width="8%">读数</td><td width="65%">吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
-<tr><td width="27%">吸附</td><td width="8%">读数</td><td width="65%">开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
+<tr><td>压缩部件</td><td>按钮</td><td>把本端口与相邻可焊接端口所连的两侧部件焊成硬连接，推近补偿两端口厚度后移除这两个端口。需两个端口已对接且都不是根部件。</td></tr>
+<tr><td>压缩部件（旋转）</td><td>按钮</td><td>与压缩焊接相同，但焊接前先按两端口相对朝向旋转一侧，使两侧部件对齐后再压紧并移除两个端口；需两端口已对接。</td></tr>
+<tr><td>重置获取</td><td>按钮</td><td>清除本端口与对方端口之间已记录的“获取”配对关系，让它们可以重新选择吸附目标；不会解除已经完成的对接。</td></tr>
+<tr><td>多重焊接</td><td>按钮</td><td>自动找出全船成对且已对接的可焊接端口，逐个执行压缩焊接，一次把多组接口并成硬连接；未对接的端口会被跳过。</td></tr>
+<tr><td>端口力度</td><td>读数</td><td>对接端口捕获目标的吸引力，0–20，步长 0.5，默认 2；越大越容易把附近对接口拉过来。仅飞行中可调。</td></tr>
+<tr><td>端口扭矩</td><td>读数</td><td>对接端口用于转正对齐的扭矩，0–20，步长 0.5，默认 2；越大越能克服偏斜把接口扭正。仅飞行中可调。</td></tr>
+<tr><td>端口滚转</td><td>读数</td><td>对接端口绕自身滚转轴的扭矩，0–20，步长 0.5，默认 0；用于让接口沿周向对齐。仅飞行中可调。</td></tr>
+<tr><td>端口范围</td><td>读数</td><td>对接端口的吸附与捕获距离，0–5m，步长 0.1m，默认 0.5m；范围越大越早开始捕捉。仅飞行中可调。</td></tr>
+<tr><td>角度</td><td>读数</td><td>吸附对齐时使用的角度偏移，0–180°，步长 15°，默认 0°；用于补偿接口的安装朝向。仅飞行中可调。</td></tr>
+<tr><td>吸附</td><td>读数</td><td>开/关，默认开。开启时吸附会强制转正且要求滚转几乎完全对齐；关闭后放宽滚转限制，也不自动转正。仅飞行中可调。</td></tr>
 </tbody>
 </table>
 

@@ -12,13 +12,13 @@
 
 ![核反应堆（1.25m）](thumbs/USI_Nuke_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">37950</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.041t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">富铀(22), 核废料(22)</td></tr>
+<tr><td>成本</td><td>37950</td></tr>
+<tr><td>质量</td><td>1.041t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(22), 核废料(22)</td></tr>
 </tbody>
 </table>
 
@@ -43,13 +43,13 @@
 
 ![核反应堆（1.25m 短型）](thumbs/USI_Nuke_125_S.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">6600</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.206t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">富铀(3), 核废料(3), 电量(500)</td></tr>
+<tr><td>成本</td><td>6600</td></tr>
+<tr><td>质量</td><td>0.206t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(3), 核废料(3), 电量(500)</td></tr>
 </tbody>
 </table>
 
@@ -74,13 +74,13 @@
 
 ![核反应堆（2.5m）](thumbs/USI_Nuke_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">255750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">7.014t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">富铀(154), 核废料(154)</td></tr>
+<tr><td>成本</td><td>255750</td></tr>
+<tr><td>质量</td><td>7.014t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(154), 核废料(154)</td></tr>
 </tbody>
 </table>
 
@@ -105,13 +105,13 @@
 
 ![核反应堆（3.75m）](thumbs/USI_Nuke_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">742500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">20.363t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">富铀(450), 核废料(450)</td></tr>
+<tr><td>成本</td><td>742500</td></tr>
+<tr><td>质量</td><td>20.363t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(450), 核废料(450)</td></tr>
 </tbody>
 </table>
 
@@ -136,13 +136,13 @@
 
 ![核反应堆（0.625m）](thumbs/USI_Nuke_625.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">4950</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.136t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">富铀(2), 核废料(2)</td></tr>
+<tr><td>成本</td><td>4950</td></tr>
+<tr><td>质量</td><td>0.136t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(2), 核废料(2)</td></tr>
 </tbody>
 </table>
 

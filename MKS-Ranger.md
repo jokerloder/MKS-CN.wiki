@@ -12,14 +12,14 @@ Ranger 系列是轻型膨胀式模块，适合早期基地。
 
 ![MKS-'游侠'农业模块](thumbs/Ranger_AgModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">12725</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.251t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(250), 肥料(100), 护根(100), 机械(500), 可回收废料(500), Construction(1000)</td></tr>
+<tr><td>成本</td><td>12725</td></tr>
+<tr><td>质量</td><td>1.251t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>补给(250), 肥料(100), 护根(100), 机械(500), 可回收废料(500), Construction(1000)</td></tr>
 </tbody>
 </table>
 
@@ -44,42 +44,42 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -91,13 +91,13 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 ![MKS-'游侠'气闸](thumbs/Ranger_Airlock.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">450</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.15t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
+<tr><td>成本</td><td>450</td></tr>
+<tr><td>质量</td><td>0.15t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
 </tbody>
 </table>
 
@@ -120,10 +120,10 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -135,14 +135,14 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 ![MKS-'游侠'锚定枢纽](thumbs/Ranger_AnchorHub.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.35t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>500</td></tr>
+<tr><td>质量</td><td>0.35t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -165,20 +165,20 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">关闭重量转移</td><td width="8%">按钮</td><td width="65%">点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
-<tr><td width="27%">启用重量转移</td><td width="8%">按钮</td><td width="65%">把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -190,14 +190,14 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 ![MKS-'游侠'辅助控制模块](thumbs/Ranger_AuxCon.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.75t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(500)</td></tr>
+<tr><td>成本</td><td>1500</td></tr>
+<tr><td>质量</td><td>0.75t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(500)</td></tr>
 </tbody>
 </table>
 
@@ -220,37 +220,37 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 **电力分配器** — 由工程师看管，把电力分配给范围内已着陆的电力耦合器。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">PDU 范围</td><td width="8%">读数</td><td width="65%">飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。</td></tr>
+<tr><td>PDU 范围</td><td>读数</td><td>飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。</td></tr>
 </tbody>
 </table>
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">电力耦合器</td><td width="8%">读数</td><td width="65%">飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -262,12 +262,12 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 ![MKS-'游侠'球形枢纽](thumbs/Ranger_BallHub.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
+<tr><td>成本</td><td>500</td></tr>
+<tr><td>质量</td><td>0.25t</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
 </tbody>
 </table>
 
@@ -290,10 +290,10 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -305,13 +305,13 @@ Ranger小基地的食物生产单元，配合储罐和回收模块维持补给�
 
 ![MKS-'游侠'电池组](thumbs/Ranger_BatPak.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(6000)</td></tr>
+<tr><td>成本</td><td>1000</td></tr>
+<tr><td>质量</td><td>0.3t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>电量(6000)</td></tr>
 </tbody>
 </table>
 
@@ -334,10 +334,10 @@ Ranger小基地的储能单元，用来削峰填谷。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -349,14 +349,14 @@ Ranger小基地的储能单元，用来削峰填谷。
 
 ![MKS-'游侠'通信实验室](thumbs/Ranger_CommPak.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.75t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(500)</td></tr>
+<tr><td>成本</td><td>1500</td></tr>
+<tr><td>质量</td><td>0.75t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(500)</td></tr>
 </tbody>
 </table>
 
@@ -381,19 +381,19 @@ Ranger早期科研点，适合行星初期边探索边攒科技。
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -405,13 +405,13 @@ Ranger早期科研点，适合行星初期边探索边攒科技。
 
 ![MKS-'游侠'“碎岩小能手”便携式采矿机](thumbs/Ranger_Crusher.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1684</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.08t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生产部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">机械(30), 可回收废料(30)</td></tr>
+<tr><td>成本</td><td>1684</td></tr>
+<tr><td>质量</td><td>0.08t</td></tr>
+<tr><td>制造商</td><td>USI-生产部门</td></tr>
+<tr><td>可存储</td><td>机械(30), 可回收废料(30)</td></tr>
 </tbody>
 </table>
 
@@ -436,31 +436,31 @@ Ranger早期科研点，适合行星初期边探索边攒科技。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -472,14 +472,14 @@ Ranger早期科研点，适合行星初期边探索边攒科技。
 
 ![MKS-'游侠'居住模块](thumbs/Ranger_HabModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">3110</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.9t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(200), 护根(200), 机械(200), 可回收废料(200), Construction(8000)</td></tr>
+<tr><td>成本</td><td>3110</td></tr>
+<tr><td>质量</td><td>1.9t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>补给(200), 护根(200), 机械(200), 可回收废料(200), Construction(8000)</td></tr>
 </tbody>
 </table>
 
@@ -502,30 +502,30 @@ Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
@@ -537,13 +537,13 @@ Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 ![MKS-'游侠'热控系统](thumbs/Ranger_HeatPump.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">750</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.15t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>750</td></tr>
+<tr><td>质量</td><td>0.15t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
@@ -566,10 +566,10 @@ Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -581,12 +581,12 @@ Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 ![MKS-'游侠'充气式储存模块](thumbs/Ranger_ISM.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">10000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.75t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
+<tr><td>成本</td><td>10000</td></tr>
+<tr><td>质量</td><td>0.75t</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
 </tbody>
 </table>
 
@@ -609,31 +609,31 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">行星仓库</td><td width="8%">读数</td><td width="65%">开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
-<tr><td width="27%">本地仓库</td><td width="8%">读数</td><td width="65%">开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -645,13 +645,13 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'小型居住模块](thumbs/Ranger_MiniHab.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.45t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
+<tr><td>成本</td><td>500</td></tr>
+<tr><td>质量</td><td>1.45t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
 </tbody>
 </table>
 
@@ -674,30 +674,30 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
@@ -709,13 +709,13 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'连接口](thumbs/Ranger_MountPoint.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">150</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.15t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>150</td></tr>
+<tr><td>质量</td><td>0.15t</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -738,10 +738,10 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -753,13 +753,13 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'侦-200电池组](thumbs/Ranger_PowerPack.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">83500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.75t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-殖民部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">Plutonium-238(20), 电量(1000)</td></tr>
+<tr><td>成本</td><td>83500</td></tr>
+<tr><td>质量</td><td>0.75t</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>Plutonium-238(20), 电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -784,37 +784,37 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **电力分配器** — 由工程师看管，把电力分配给范围内已着陆的电力耦合器。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">PDU 范围</td><td width="8%">读数</td><td width="65%">飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。</td></tr>
+<tr><td>PDU 范围</td><td>读数</td><td>飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。</td></tr>
 </tbody>
 </table>
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">电力耦合器</td><td width="8%">读数</td><td width="65%">飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
@@ -826,13 +826,13 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'表层筛分器](thumbs/Ranger_Sifter.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.09t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生产部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">机械(50), 可回收废料(50)</td></tr>
+<tr><td>成本</td><td>2200</td></tr>
+<tr><td>质量</td><td>0.09t</td></tr>
+<tr><td>制造商</td><td>USI-生产部门</td></tr>
+<tr><td>可存储</td><td>机械(50), 可回收废料(50)</td></tr>
 </tbody>
 </table>
 
@@ -857,31 +857,31 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -893,13 +893,13 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'“炼钢小能手”便携式冶炼炉](thumbs/Ranger_Smelter.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1684</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.08t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生产部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">机械(30), 可回收废料(30)</td></tr>
+<tr><td>成本</td><td>1684</td></tr>
+<tr><td>质量</td><td>0.08t</td></tr>
+<tr><td>制造商</td><td>USI-生产部门</td></tr>
+<tr><td>可存储</td><td>机械(30), 可回收废料(30)</td></tr>
 </tbody>
 </table>
 
@@ -924,31 +924,31 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 
@@ -960,12 +960,12 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'垂直转接器（2.5m）](thumbs/Ranger_VBracket.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">暗影太空工业（USI）</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.25t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
 </tbody>
 </table>
 
@@ -988,14 +988,14 @@ Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ![MKS-'游侠'充气式车间](thumbs/Ranger_Workshop.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">90870</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.832t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-生产部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">材料套装(200), 专业零件(200), 机械(2500), 可回收废料(2500), Construction(2000)</td></tr>
+<tr><td>成本</td><td>90870</td></tr>
+<tr><td>质量</td><td>1.832t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-生产部门</td></tr>
+<tr><td>可存储</td><td>材料套装(200), 专业零件(200), 机械(2500), 可回收废料(2500), Construction(2000)</td></tr>
 </tbody>
 </table>
 
@@ -1021,51 +1021,51 @@ Ranger小基地的制造与维修点，支撑基地自我维持。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
 **建造工头** — 召集附近乘员与建造助手，提高 EVA 建造可承载的质量上限。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">启用建造系统</td><td width="8%">按钮</td><td width="65%">需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
+<tr><td>启用建造系统</td><td>按钮</td><td>需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">配方：</td><td width="8%">读数</td><td width="65%">显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
-<tr><td width="27%">B1：安装 [无]</td><td width="8%">按钮</td><td width="65%">把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
-<tr><td width="27%">B1：下一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
-<tr><td width="27%">B1：上一个配置</td><td width="8%">按钮</td><td width="65%">把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
 </tbody>
 </table>
 

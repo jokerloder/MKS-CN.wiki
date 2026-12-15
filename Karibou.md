@@ -12,12 +12,12 @@ Karibou 系列是双人/四人级远征漫游车模块。
 
 ![Karibou 转接板](thumbs/KER_Adapter.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>2000</td></tr>
+<tr><td>质量</td><td>0.5t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -40,12 +40,12 @@ Karibou 2.5m 转接板，带可展开着陆支柱，内置燃料切换，默认�
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -57,12 +57,12 @@ Karibou 2.5m 转接板，带可展开着陆支柱，内置燃料切换，默认�
 
 ![Karibou 货舱](thumbs/KER_CargoBay.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">4000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">2.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>4000</td></tr>
+<tr><td>质量</td><td>2.5t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -85,12 +85,12 @@ Karibou 大型货舱，带可展开坡道和多个内部、顶部安装点。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -102,12 +102,12 @@ Karibou 大型货舱，带可展开坡道和多个内部、顶部安装点。
 
 ![Karibou 货箱](thumbs/KER_Crate.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.4t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>1000</td></tr>
+<tr><td>质量</td><td>0.4t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -130,14 +130,14 @@ Karibou 扁平储物箱，可切换 28 种资源，每种上限 2500。
 
 ![Karibou 乘员舱](thumbs/KER_CrewCab.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">4</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">补给(500), 护根(500), 电量(150)</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>乘员容量</td><td>4</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>补给(500), 护根(500), 电量(150)</td></tr>
 </tbody>
 </table>
 
@@ -160,12 +160,12 @@ Karibou 强化乘员舱，可容纳 4 人，自带较长可居时间，并带乘
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -177,12 +177,12 @@ Karibou 强化乘员舱，可容纳 4 人，自带较长可居时间，并带乘
 
 ![Karibou 平板轮舱](thumbs/KER_FlatBed.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.25t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>1.25t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -205,12 +205,12 @@ Karibou 平板轮舱，带 10 个货物安装节点和左右轮节点。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -222,13 +222,13 @@ Karibou 平板轮舱，带 10 个货物安装节点和左右轮节点。
 
 ![Karibou UKS 多向枢纽](thumbs/KER_Hub.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">11650</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(400), 机械(500), 补给(500), 护根(500)</td></tr>
+<tr><td>成本</td><td>11650</td></tr>
+<tr><td>质量</td><td>1.5t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(400), 机械(500), 补给(500), 护根(500)</td></tr>
 </tbody>
 </table>
 
@@ -251,12 +251,12 @@ Karibou 多向枢纽，可安装 MKS Mark-V 标准部件，并储有电、机械
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -268,12 +268,12 @@ Karibou 多向枢纽，可安装 MKS Mark-V 标准部件，并储有电、机械
 
 ![Karibou 储物箱](thumbs/KER_INVCrate.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.4t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>1000</td></tr>
+<tr><td>质量</td><td>0.4t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -296,14 +296,14 @@ Karibou 储物箱，提供 24 个库存槽位，用来放可搬物件。
 
 ![Karibou 客舱](thumbs/KER_PassengerCab.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">10</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(150), 补给(500), 护根(500)</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>乘员容量</td><td>10</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(150), 补给(500), 护根(500)</td></tr>
 </tbody>
 </table>
 
@@ -326,12 +326,12 @@ Karibou 客舱，可容纳 10 人，但本身没有可居部件。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -343,13 +343,13 @@ Karibou 客舱，可容纳 10 人，但本身没有可居部件。
 
 ![Karibou 控制模块](thumbs/KER_RCSBlock.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.8t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000), 单组元推进剂(500)</td></tr>
+<tr><td>成本</td><td>2000</td></tr>
+<tr><td>质量</td><td>0.8t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(1000), 单组元推进剂(500)</td></tr>
 </tbody>
 </table>
 
@@ -372,13 +372,13 @@ RCS 耗单组元燃料，需备足；反应轮持续耗电。
 
 ![Karibou 径向探针](thumbs/KER_RadialProbe.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(10)</td></tr>
+<tr><td>成本</td><td>1500</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(10)</td></tr>
 </tbody>
 </table>
 
@@ -401,14 +401,14 @@ Karibou 径向探针，带无人控制、小型反应轮、SAS 和天线。
 
 ![Karibou 远征漫游车](thumbs/KER_RoverCab.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">4500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">3</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(500), 补给(500), 护根(500)</td></tr>
+<tr><td>成本</td><td>4500</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>乘员容量</td><td>3</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(500), 补给(500), 护根(500)</td></tr>
 </tbody>
 </table>
 
@@ -431,12 +431,12 @@ Karibou 远征漫游车驾驶舱，可容纳 3 人，集操控、科研、通信
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -448,13 +448,13 @@ Karibou 远征漫游车驾驶舱，可容纳 3 人，集操控、科研、通信
 
 ![Karibou S.A.B.R.E. 引擎](thumbs/KER_SABRE.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">6000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">进气(2)</td></tr>
+<tr><td>成本</td><td>6000</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>进气(2)</td></tr>
 </tbody>
 </table>
 
@@ -477,13 +477,13 @@ Karibou 可径向安装的 S.A.B.R.E. 引擎，有吸气与闭循环两种模式
 
 ![可展开应急庇护所](thumbs/KER_Shelter.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">.24t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>.24t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -506,12 +506,12 @@ Karibou 可径向安装的 S.A.B.R.E. 引擎，有吸气与闭循环两种模式
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -523,12 +523,12 @@ Karibou 可径向安装的 S.A.B.R.E. 引擎，有吸气与闭循环两种模式
 
 ![Karibou 货罐](thumbs/KER_Tank.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">1000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.4t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>1000</td></tr>
+<tr><td>质量</td><td>0.4t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -551,13 +551,13 @@ Karibou 扁平货罐，可切换 8 种燃料或资源。
 
 ![Karibou VTOL 引擎](thumbs/KER_VTOL.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">液体燃料(180), 氧化剂(220), 电量, 单组元推进剂</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>液体燃料(180), 氧化剂(220), 电量, 单组元推进剂</td></tr>
 </tbody>
 </table>
 
@@ -580,13 +580,13 @@ Karibou 重型双联垂直起降引擎，单台 250kN，双喷管各 20° 矢量
 
 ![Karibou 轮式储物柜](thumbs/KER_WheelBay.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">2t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>2500</td></tr>
+<tr><td>质量</td><td>2t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -609,12 +609,12 @@ Karibou 轮式储物柜，既是挂轮子的轮舱，又是大容量储箱。
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">已展开</td><td width="8%">读数</td><td width="65%">只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
-<tr><td width="27%">展开</td><td width="8%">按钮</td><td width="65%">消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
-<tr><td width="27%">收回</td><td width="8%">按钮</td><td width="65%">播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
 </tbody>
 </table>
 
@@ -626,13 +626,13 @@ Karibou 轮式储物柜，既是挂轮子的轮舱，又是大容量储箱。
 
 ![Karibou 轮式储物舱（short）](thumbs/KER_WheelBay_Short.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">2000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>2000</td></tr>
+<tr><td>质量</td><td>1t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -655,13 +655,13 @@ Karibou 轮式储物舱短款，带轮节点，也是储箱。
 
 ![Karibou 模块化轮胎](thumbs/KER_Wheel_01.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">500</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.05t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>500</td></tr>
+<tr><td>质量</td><td>0.05t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 

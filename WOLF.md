@@ -12,13 +12,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_AgricultureModule375](thumbs/Agriculture.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -30,13 +30,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_BioreactorModule375](thumbs/Bioreactor.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -48,10 +48,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -63,12 +63,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 货运集装箱（1.25m）](thumbs/CargoKontainer_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">490</td></tr>
-<tr><td width="20%">质量</td><td width="80%">1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>490</td></tr>
+<tr><td>质量</td><td>1t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -82,12 +82,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 货运集装箱（2.5m）](thumbs/CargoKontainer_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">8000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>8000</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -101,12 +101,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 货运集装箱（3.75m）](thumbs/CargoKontainer_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">25740</td></tr>
-<tr><td width="20%">质量</td><td width="80%">7t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>25740</td></tr>
+<tr><td>质量</td><td>7t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -120,12 +120,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 货运集装箱（5m）](thumbs/CargoKontainer_500.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">63360</td></tr>
-<tr><td width="20%">质量</td><td width="80%">15t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>63360</td></tr>
+<tr><td>质量</td><td>15t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -139,11 +139,11 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Connector](thumbs/ConnectorModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">800</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.005t</td></tr>
+<tr><td>成本</td><td>800</td></tr>
+<tr><td>质量</td><td>0.005t</td></tr>
 </tbody>
 </table>
 
@@ -155,12 +155,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 乘员货柜（1.25m）](thumbs/CrewCargoKontainer_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">490</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>490</td></tr>
+<tr><td>质量</td><td>3t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -174,12 +174,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 乘员货柜（2.5m）](thumbs/CrewCargoKontainer_250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">8000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">4.5t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>8000</td></tr>
+<tr><td>质量</td><td>4.5t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -193,12 +193,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 乘员货柜（3.75m）](thumbs/CrewCargoKontainer_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">25740</td></tr>
-<tr><td width="20%">质量</td><td width="80%">21t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>25740</td></tr>
+<tr><td>质量</td><td>21t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -212,12 +212,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 乘员货柜（5m）](thumbs/CrewCargoKontainer_500.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">63360</td></tr>
-<tr><td width="20%">质量</td><td width="80%">45t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
+<tr><td>成本</td><td>63360</td></tr>
+<tr><td>质量</td><td>45t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
 </tbody>
 </table>
 
@@ -231,13 +231,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Depot](thumbs/Depot.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -249,13 +249,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_ExtractorModule375](thumbs/Extractor.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -267,13 +267,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_FabricatorModule375](thumbs/Fabricator.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -285,13 +285,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Habitation375](thumbs/Habitation.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">21000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>21000</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -303,12 +303,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Harvester_125](thumbs/Harvester_125.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">12230</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>12230</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -321,12 +321,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Harvester_375](thumbs/Harvester_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -339,12 +339,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_FuelHopper250](thumbs/HopperFuel250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -358,10 +358,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -373,12 +373,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_FuelHopper375](thumbs/HopperFuel375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -392,10 +392,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -407,12 +407,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_HarvestingHopper250](thumbs/HopperHarvesting250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -427,10 +427,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -442,12 +442,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_HarvestingHopper375](thumbs/HopperHarvesting375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -462,10 +462,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -477,12 +477,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_ManufacturingHopper250](thumbs/HopperManufacturing250.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -496,10 +496,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -511,12 +511,12 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_ManufacturingHopper375](thumbs/HopperManufacturing375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">3.457t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>3.457t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
 </tbody>
 </table>
 
@@ -530,10 +530,10 @@ WOLF 独立物流系统的部件。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
@@ -545,13 +545,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_LifeSupport375](thumbs/LifeSupport.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">21000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>21000</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -563,13 +563,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_MaintenanceModule375](thumbs/MaintenanceModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">55620</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>55620</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -581,13 +581,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_PowerModule375](thumbs/PowerModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">55620</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>55620</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -599,13 +599,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_RefineryModule375](thumbs/Refinery.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -617,13 +617,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_ScienceModule375](thumbs/ScienceModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">21000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>21000</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -635,14 +635,14 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 终端（10m）](thumbs/Terminal_10m.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">35165</td></tr>
-<tr><td width="20%">质量</td><td width="80%">24.223t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">12</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(12000)</td></tr>
+<tr><td>成本</td><td>35165</td></tr>
+<tr><td>质量</td><td>24.223t</td></tr>
+<tr><td>乘员容量</td><td>12</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>电量(12000)</td></tr>
 </tbody>
 </table>
 
@@ -657,38 +657,38 @@ WOLF 独立物流系统的部件。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">电力耦合器</td><td width="8%">读数</td><td width="65%">飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
 </tbody>
 </table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">关闭重量转移</td><td width="8%">按钮</td><td width="65%">点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
-<tr><td width="27%">启用重量转移</td><td width="8%">按钮</td><td width="65%">把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
@@ -700,14 +700,14 @@ WOLF 独立物流系统的部件。
 
 ![WOLF 终端（3.75m）](thumbs/Terminal_375.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">21000</td></tr>
-<tr><td width="20%">质量</td><td width="80%">12t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">6</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-后勤部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>21000</td></tr>
+<tr><td>质量</td><td>12t</td></tr>
+<tr><td>乘员容量</td><td>6</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -721,28 +721,28 @@ WOLF 独立物流系统的部件。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">电力耦合器</td><td width="8%">读数</td><td width="65%">飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
 </tbody>
 </table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">地面系绳</td><td width="8%">按钮</td><td width="65%">需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
 </tbody>
 </table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-<table width="100%">
-<thead><tr><th align="left" width="27%">项目</th><th align="left" width="8%">类型</th><th align="left" width="65%">作用</th></tr></thead>
+<table>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
 <tbody>
-<tr><td width="27%">效率调节</td><td width="8%">读数</td><td width="65%">飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
 </tbody>
 </table>
 
@@ -754,13 +754,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_TransportModule375](thumbs/TransportModule.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -772,13 +772,13 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_WasteProcessor375](thumbs/WasteProcessor.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">56410</td></tr>
-<tr><td width="20%">质量</td><td width="80%">5t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">0</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(1000)</td></tr>
+<tr><td>成本</td><td>56410</td></tr>
+<tr><td>质量</td><td>5t</td></tr>
+<tr><td>乘员容量</td><td>0</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
 </tbody>
 </table>
 
@@ -790,11 +790,11 @@ WOLF 独立物流系统的部件。
 
 ![WOLF_Transporter](thumbs/Transporter.png)
 
-<table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<table>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">800</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.005t</td></tr>
+<tr><td>成本</td><td>800</td></tr>
+<tr><td>质量</td><td>0.005t</td></tr>
 </tbody>
 </table>
 
