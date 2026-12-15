@@ -13,12 +13,12 @@ Akita 系列是小型越野运输车。
 ![Akita 车板](thumbs/Akita_Bed.png)
 
 <table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.1t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(50)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(50)</td></tr>
 </tbody>
 </table>
 
@@ -40,12 +40,12 @@ Akita 可展开平板车板，提供货物安装节点和轮轴节点。
 ![Akita 核心舱](thumbs/Akita_Cab.png)
 
 <table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.12t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量(50), 单组元推进剂(40)</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.12t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(50), 单组元推进剂(40)</td></tr>
 </tbody>
 </table>
 
@@ -71,12 +71,12 @@ Akita 漫游车的核心连接件，汇总车轮、货架和座椅。
 ![Akita 控制座椅](thumbs/Akita_Seat.png)
 
 <table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.07t</td></tr>
-<tr><td width="20%">乘员容量</td><td width="80%">1</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.07t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
 </tbody>
 </table>
 
@@ -100,12 +100,12 @@ Akita 外部控制座椅，可坐 1 名乘员。
 ![Akita 车轮](thumbs/Akita_Wheel.png)
 
 <table width="100%">
-<thead><tr><th align="left" width="20%">项</th><th align="left" width="80%">值</th></tr></thead>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
 <tbody>
-<tr><td width="20%">成本</td><td width="80%">200</td></tr>
-<tr><td width="20%">质量</td><td width="80%">0.05t</td></tr>
-<tr><td width="20%">制造商</td><td width="80%">USI-载具部门</td></tr>
-<tr><td width="20%">可存储</td><td width="80%">电量</td></tr>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.05t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
 </tbody>
 </table>
 
