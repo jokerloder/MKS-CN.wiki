@@ -153,7 +153,7 @@ MKS 的很多设计围绕生命维持。不装 USI-LS，殖民地会「没有挑
 
 ### 坑 2：以为多装回收器能叠加
 
-**能叠加**，但总覆盖率被最高回收率封顶（见[生命维持篇](Mechanics-LifeSupport.md)第三节）。
+**能叠加**，但总覆盖率被最高回收率封顶（见[生命维持篇](Mechanics-LifeSupport)第三节）。
 
 ### 坑 3：钻头选错资源
 
@@ -189,9 +189,9 @@ Tundra 精炼厂耗电 **1900/分**，一块太阳能板根本不够。
 
 | 想了解 | 看这篇 |
 |---|---|
-| 补给怎么算、回收器怎么配 | [机制 · 生命维持](Mechanics-LifeSupport.md) |
-| 殖民地研究怎么涨 | [机制 · 殖民地](Mechanics-Kolony.md) |
-| 资源怎么运 | [机制 · 物流](Mechanics-Logistics.md) |
-| 怎么造船/焊接 | [机制 · 建造](Mechanics-Construction.md) |
-| 矿变材料怎么算 | [机制 · 采矿与精炼](Mechanics-Mining.md) |
-| 某个部件的参数 | [部件手册](Home.md) |
+| 补给怎么算、回收器怎么配 | [机制 · 生命维持](Mechanics-LifeSupport) |
+| 殖民地研究怎么涨 | [机制 · 殖民地](Mechanics-Kolony) |
+| 资源怎么运 | [机制 · 物流](Mechanics-Logistics) |
+| 怎么造船/焊接 | [机制 · 建造](Mechanics-Construction) |
+| 矿变材料怎么算 | [机制 · 采矿与精炼](Mechanics-Mining) |
+| 某个部件的参数 | [部件手册](Home) |
